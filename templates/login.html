@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Öckë Green Solutions</title>
+    <link rel="stylesheet" href="/static/css/index.css">
+</head>
+<body>
+    <header class="header-flex">
+        <div class="logo-title">
+            <a href="index.html" style="color:inherit;text-decoration:none;font-weight:bold;font-size:2.2rem;">Öckë Green Solutions</a>
+        </div>
+    </header>
+    <div class="hero">
+        <h2>Login</h2>
+    </div>
+    <main>
+        <section style="max-width:900px;margin:auto;padding:2rem 1rem;">
+            <form method="POST" action="/login">
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <form action="forum.html">
+              <button type="submit" >Login</button>
+              </form>
+            </form>
+            <p>Don't have an account? </p><br>
+            <form action="register.html">
+            <button >Register here</button>
+            </form>
+    </main>
+    <footer>
+        <p>Contact us: contact@ocke.com | +33 1 23 45 67 89</p>
+        <p>&copy; 2025 Öckë Green Solutions. All rights reserved.</p>
+    </footer>
+</body>
+</html>
